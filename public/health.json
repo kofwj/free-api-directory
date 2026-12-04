@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-04",
   "checks": [
     {
       "category": "llm",
@@ -191,7 +191,7 @@
       "category": "stock",
       "name": "Twelve Data",
       "docs": "https://twelvedata.com/docs",
-      "status": "ERR TimeoutError: The read operation timed out"
+      "status": 200
     },
     {
       "category": "stock",
@@ -467,7 +467,7 @@
       "category": "china",
       "name": "百度 AI 搜索",
       "docs": "https://ai-bio.cn/baidu-ai-search/",
-      "status": 200
+      "status": "ERR URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
       "category": "china",
