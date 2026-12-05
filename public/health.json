@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "checks": [
     {
       "category": "llm",
@@ -467,7 +467,7 @@
       "category": "china",
       "name": "百度 AI 搜索",
       "docs": "https://ai-bio.cn/baidu-ai-search/",
-      "status": "ERR URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+      "status": 200
     },
     {
       "category": "china",
