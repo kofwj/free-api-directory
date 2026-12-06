@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "checks": [
     {
       "category": "llm",
@@ -233,7 +233,7 @@
       "category": "maps",
       "name": "百度地图 Web 服务",
       "docs": "https://lbsyun.baidu.com/",
-      "status": 200
+      "status": "ERR URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
       "category": "maps",
