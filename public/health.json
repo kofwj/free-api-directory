@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "checks": [
     {
       "category": "llm",
@@ -209,7 +209,7 @@
       "category": "stock",
       "name": "FRED",
       "docs": "https://fred.stlouisfed.org/docs/api/api_key.html",
-      "status": 200
+      "status": "ERR TimeoutError: The read operation timed out"
     },
     {
       "category": "stock",
@@ -227,7 +227,7 @@
       "category": "maps",
       "name": "高德地图 Web 服务",
       "docs": "https://lbs.amap.com/",
-      "status": 200
+      "status": "ERR URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
       "category": "maps",
