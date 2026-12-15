@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "checks": [
     {
       "category": "llm",
@@ -371,7 +371,7 @@
       "category": "media",
       "name": "Pixabay",
       "docs": "https://pixabay.com/api/docs/",
-      "status": 200
+      "status": "ERR HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "category": "media",
