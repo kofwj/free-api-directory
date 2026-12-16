@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "checks": [
     {
       "category": "llm",
@@ -53,7 +53,7 @@
       "category": "llm",
       "name": "百度文心（百度千帆）",
       "docs": "https://qianfan.cloud.baidu.com/",
-      "status": 200
+      "status": "ERR URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "category": "llm",
@@ -371,7 +371,7 @@
       "category": "media",
       "name": "Pixabay",
       "docs": "https://pixabay.com/api/docs/",
-      "status": "ERR HTTPError: HTTP Error 429: Too Many Requests"
+      "status": 200
     },
     {
       "category": "media",
