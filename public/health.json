@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "checks": [
     {
       "category": "llm",
@@ -65,7 +65,7 @@
       "category": "llm",
       "name": "火山引擎豆包",
       "docs": "https://www.volcengine.com/",
-      "status": "ERR TimeoutError: The read operation timed out"
+      "status": 200
     },
     {
       "category": "llm",
