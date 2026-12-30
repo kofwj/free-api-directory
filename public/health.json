@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "checks": [
     {
       "category": "llm",
@@ -437,7 +437,7 @@
       "category": "china",
       "name": "聚合数据",
       "docs": "https://www.juhe.cn/docs/4",
-      "status": 200
+      "status": "ERR HTTPError: HTTP Error 405: Not Allowed"
     },
     {
       "category": "china",
