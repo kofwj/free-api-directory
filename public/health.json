@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "checks": [
     {
       "category": "llm",
@@ -281,7 +281,7 @@
       "category": "ip-express",
       "name": "ip-api.com",
       "docs": "https://ip-api.com/",
-      "status": "ERR URLError: <urlopen error timed out>"
+      "status": 200
     },
     {
       "category": "ip-express",
